@@ -6,9 +6,9 @@
     "all": "run-s lint build build:example test",
     "test": "karma start karma.conf.cjs",
     "start": "SINGLE_START=1 npm run dev",
-    "dev": "run-p 'build -- watch' 'test -- --no-single-run --auto-watch'",
+    "dev": "run-p 'build -- --watch' 'test -- --no-single-run --auto-watch'",
     "lint": "eslint .",
-    "build": "microbundle -f modern --target node",
+    "build": "tsc -p tsconfig.build.json",
     "build:example": "vite build --config vite.config.example.js",
     "prepare": "npm run build"
   },
@@ -20,7 +20,6 @@
   ],
   "author": "bpmn.io contributors",
   "type": "module",
-  "source": "./src/index.ts",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
@@ -61,7 +60,6 @@
     "karma-tldr-reporter": "^1.0.0",
     "karma-webpack": "^5.0.1",
     "lang-feel": "^4.0.2",
-    "microbundle": "^0.15.1",
     "mocha": "^12.0.3",
     "npm-run-all2": "^9.1.0",
     "ts-loader": "^9.6.2",
@@ -79,10 +77,5 @@
   },
   "files": [
     "dist"
-  ],
-  "overrides": {
-    "rollup-plugin-typescript2": {
-      "picomatch": "2.3.1"
-    }
-  }
+  ]
 }

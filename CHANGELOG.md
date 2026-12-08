@@ -8,6 +8,7 @@ ___Note:__ Yet to be released changes appear here._
 
 - `DEPS`: update to `@codemirror/language@6.13.1`
 - `DEPS`: update to `@lezer/highlight@1.2.5`
+- `CHORE`: build distribution with `tsc` instead of `microbundle`
 
 ## 0.2.2
 
