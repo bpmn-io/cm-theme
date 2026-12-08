@@ -36,7 +36,12 @@ module.exports = function(karma) {
         rules: [
           {
             test: /\.ts?$/,
-            use: 'ts-loader',
+            loader: 'ts-loader',
+            options: {
+              compilerOptions: {
+                types: [ 'mocha' ]
+              }
+            },
             exclude: /node_modules/,
           }
         ]
