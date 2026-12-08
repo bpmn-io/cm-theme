@@ -79,5 +79,10 @@
   },
   "files": [
     "dist"
-  ]
+  ],
+  "overrides": {
+    "rollup-plugin-typescript2": {
+      "picomatch": "2.3.1"
+    }
+  }
 }
