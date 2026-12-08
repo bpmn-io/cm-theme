@@ -30,7 +30,7 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@codemirror/language": "^6.12.3",
+    "@codemirror/language": "^6.13.1",
     "@lezer/highlight": "^1.2.3"
   },
   "peerDependencies": {
