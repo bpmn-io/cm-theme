@@ -7,6 +7,7 @@ All notable changes to [@bpmn-io/cm-theme](https://github.com/bpmn-io/cm-theme) 
 ___Note:__ Yet to be released changes appear here._
 
 - `DEPS`: update to `@codemirror/language@6.13.1`
+- `DEPS`: update to `@lezer/highlight@1.2.5`
 
 ## 0.2.2
 
