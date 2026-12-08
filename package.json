@@ -31,7 +31,7 @@
   "license": "MIT",
   "dependencies": {
     "@codemirror/language": "^6.13.1",
-    "@lezer/highlight": "^1.2.3"
+    "@lezer/highlight": "^1.2.5"
   },
   "peerDependencies": {
     "@codemirror/state": "^6.0.0",
